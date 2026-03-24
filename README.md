@@ -1,4 +1,4 @@
-# Bevor index.php ausgefürt wird, füge bitte File "shortenedUrl.json"  hinzu
+Bevor index.php ausgefürt wird, füge bitte File "shortenedUrl.json"  hinzu
 * Wie stellst du sicher, dass nur gültige URLs verarbeitet werden?
   * Weil es geprüft wird, dass request body nicht leer ist
   * Weil url contains domain url für Max Energy
